@@ -12,6 +12,6 @@
     "@wagmi/core": "2.6.5"
   },
   "devDependencies": {
-    "@vitejs/plugin-vue": "5.0.2"
+    "@vitejs/plugin-vue": "5.2.4"
   }
 }
